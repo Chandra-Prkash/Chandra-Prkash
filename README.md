@@ -22,7 +22,9 @@ Python · pandas · NumPy · SciPy · scikit-learn · SQL · Streamlit · pytest
 
 ## Background
 
-I came to data science from operations reporting, so I care about whether a result changes a decision.
+- Generalist at Outlier, an AI training platform: 126 tasks reviewing, ranking and refining model responses
+- B.Sc. in Mathematical Computing, 2025–2029 (in progress)
+- Earlier: a year in operations, building Python data pipelines and reporting dashboards
 
 **Open to remote data scientist and AI evaluation roles.**
 [Portfolio](https://chandra-prkash.github.io/ai-training-math-stats-benchmarks/)
