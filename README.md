@@ -3,7 +3,7 @@
 **Data scientist focused on AI evaluation: testing whether models, and the numbers behind them, can be trusted.**
 
 I build Python tools that grade model answers, check statistical claims and turn messy data into
-decisions. Each project below has tests, and its README states the limits.
+decisions. Every project below is checked automatically on GitHub Actions.
 
 ## AI evaluation
 
