@@ -7,6 +7,7 @@ decisions. Every project below is checked automatically on GitHub Actions.
 
 ## AI evaluation
 
+- **[llm-judge-audit](https://github.com/Chandra-Prkash/llm-judge-audit)**: can you trust an AI to grade other AIs? I compared GPT-4's verdicts with 65 human raters. It agrees with humans as often as they agree with each other, but it favours its own answers and changed its verdict 16% of the time when the answers swapped places
 - **[llm-eval-harness](https://github.com/Chandra-Prkash/llm-eval-harness)**: grades model answers with explicit checks and measures how well human raters agree, using Cohen's kappa
 - **[ai-training-math-stats-benchmarks](https://github.com/Chandra-Prkash/ai-training-math-stats-benchmarks)**: three benchmark tasks with verified solutions and automatic graders that explain why a model's answer is wrong
 
