@@ -13,7 +13,7 @@ decisions. Every project below is checked automatically on GitHub Actions.
 
 ## Data science
 
-- **[customer-churn-rfm-sql](https://github.com/Chandra-Prkash/customer-churn-rfm-sql)**: predicts which of 23,500 customers will stop buying, using SQL and scikit-learn (ROC-AUC 0.805 on a later period). The README explains a data leak I found and fixed, and how it changed which model won
+- **[customer-churn-rfm-sql](https://github.com/Chandra-Prkash/customer-churn-rfm-sql)**: predicts which of 23,500 customers will stop buying, using SQL and scikit-learn (ROC-AUC 0.805 on a later period). The README explains a data leak I found and fixed, and how it changed which model won ([live app](https://chandra-prkash-customer-churn-rfm-sql-app-d7p56c.streamlit.app/))
 - **[ndr-audit](https://github.com/Chandra-Prkash/ndr-audit)**: explainable anomaly detection for failed deliveries. On simulated data with full coverage, 75% of its flags were right and it caught 79% of fakes; the README shows where it stops working
 - **[abtest-planner](https://github.com/Chandra-Prkash/abtest-planner)**: sample size, power and confidence intervals for A/B tests, with a warning when a "significant" result comes from an underpowered test
 - **[lp-scheduler](https://github.com/Chandra-Prkash/lp-scheduler)**: finds the cheapest staff schedule that meets demand, using integer programming
